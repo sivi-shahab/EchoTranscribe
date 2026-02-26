@@ -1,0 +1,5 @@
+{
+  "name": "EchoLive AI",
+  "description": "Real-time conversational AI with live voice interaction and transcription.",
+  "requestFramePermissions": ["microphone"]
+}
